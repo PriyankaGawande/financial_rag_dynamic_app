@@ -1,0 +1,25 @@
+
+data:
+  source_path: "data/stock_news.json"
+  embedding_persist: "data/embeddings.npz"
+
+embeddings:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  batch_size: 32
+
+retriever:
+  type: "faiss"
+  top_k: 3
+
+llm:
+  use_api: false
+  provider: "local_fallback"
+  model: "gpt-4"
+  temperature: 0.2
+
+api:
+  host: "127.0.0.1"
+  port: 8000
+
+ui:
+  title: "Dynamic Financial RAG Chatbot"

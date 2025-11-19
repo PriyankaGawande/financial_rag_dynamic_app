@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+sentence-transformers
+faiss-cpu
+streamlit
+requests
+pytest
+pyyaml
+python-dotenv
