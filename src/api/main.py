@@ -1,4 +1,5 @@
 
+# Main file to run fastapi
 from fastapi import FastAPI
 from pydantic import BaseModel
 from src.pipeline.rag_pipeline import DynamicRAG
@@ -10,7 +11,7 @@ rag = DynamicRAG()
 class ChatRequest(BaseModel):
     query: str
     top_k: int = None
-    
+
 @app.get("/")
 def root():
     return {"message": "RAG pipeline is running successfully"}
